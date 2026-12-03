@@ -1,40 +1,114 @@
-<h1 align="center">Olá, eu sou o Luander <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
+<h1 align="center">Hi, I'm Luan Santos</h1>
+
+<hr>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Do+laborat%C3%B3rio+de+gen%C3%A9tica+para+a+tecnologia+%F0%9F%A7%AC%E2%9E%A1%EF%B8%8F%F0%9F%92%BB;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%40+PUC+Minas;Em+busca+de+est%C3%A1gio+em+TI" alt="Typing SVG" />
+  <b>Information Systems Student · JavaScript Developer · Frontend · From the Lab to Tech</b>
 </p>
-
-## 👨‍💻 Sobre mim
-
-- 🧬 Técnico de laboratório sênior há mais de 6 anos, com foco em extração de DNA/RNA para NGS e onco-hematologia
-- 🎓 Cursando **Gestão de Sistemas de Informação** na **PUC Minas** (previsão: 2029)
-- 🌱 Estudando **JavaScript**, **Python** e **C#**
-- 🔭 Projeto em destaque: **[GYM Manager](https://github.com/SEU_USUARIO/gym-manager)**, sistema web de gestão de academias
-- 🎯 Procurando **estágio em tecnologia**
-- 📍 Belo Horizonte, MG
-
-## 🛠️ Tecnologias
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-## 📊 Estatísticas
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevLuanderlayout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+  <a href="https://www.linkedin.com/in/luansantos-97930128a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="mailto:luanricardobh9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
-## 📫 Contato
+---
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/luan-santos-97930128a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:luanricardobh10@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+Information Systems student at **PUC Minas**, building web projects with **JavaScript**, **HTML** and **CSS**, and versioning everything with **Git/GitHub**. I'm especially interested in **frontend development** and **management systems**.
+
+Before tech, I spent **6+ years** in clinical and research laboratories at **Grupo Fleury**, working with **DNA/RNA extraction for NGS** and **oncohematology**. Working in a highly regulated environment taught me **process discipline**, **quality control** and **attention to data** — skills I now bring to software. I'm currently looking for a **tech internship**.
+
+---
+
+## Experience
+
+| Period | Role | Company |
+|:---:|:---:|:---:|
+| May 2025 — Present | Mid-level Laboratory Technician | **Grupo Fleury** |
+| Jan 2022 — May 2025 | Laboratory Technician | **Grupo Fleury** |
+| Dec 2020 — Jan 2022 | Laboratory Assistant | **Grupo Fleury** |
+| Aug 2020 — Dec 2020 | Intern | **São Marcos Saúde e Medicina Diagnóstica** |
+| Sep 2018 — Jan 2019 | Intern | **Fundação Hemominas** |
+
+<details>
+<summary><b>What I work on</b></summary>
+
+<br>
+
+- Manual DNA extraction from histological blocks for **NGS research**
+- Manual DNA and RNA extraction in **oncohematology**
+- Reagent and supply management, equipment temperature control
+- Lab organization under the **5S program**
+- Earlier: automated genetics (COVID) and serology testing, automated hematology and patient sample collection
+
+</details>
+
+---
+
+## Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white">
+</p>
+
+| Area | Technologies |
+|:---:|:---:|
+| **Languages** | JavaScript |
+| **Frontend** | HTML, CSS, JavaScript, responsive layouts, DOM manipulation |
+| **Tools** | Git, GitHub, GitHub Pages, VS Code |
+| **Currently learning** | [ ] |
+
+---
+
+## Featured projects
+
+| Project | Description | Stack |
+|:---:|:---:|:---:|
+| [gym-manager](https://github.com/YOUR_USERNAME/gym-manager) | Web-based gym management system, built by a team of six students | HTML · CSS · JavaScript |
+| [project-name](https://github.com/YOUR_USERNAME/project-name) | BI system for IMBEL to manage security guard scheduling (university project) | [Tech] |
+| [project-name](https://github.com/YOUR_USERNAME/project-name) | [Short description] | [Tech] |
+
+<details>
+<summary><b>Academic & personal highlights</b></summary>
+
+<br>
+
+- Moving from **6+ years in laboratory work** into software development
+- Hands-on experience with quality control, biosafety and structured process documentation
+- [Highlight]
+
+</details>
+
+---
+
+## Education & certifications
+
+**Bachelor's in Information Systems Management** — PUC Minas (2025–2029) · Belo Horizonte, MG
+
+**Technical Degree in Chemistry** — CENTEC (2018–2019) · Contagem, MG
+
+| Certification | Issuer |
+|:---:|:---:|
+| Building a Career as a Data Scientist | [Issuer] |
+| ICEG, ICEI and FMD Meeting | PUC Minas |
+| English and Conversation | [Issuer] |
+| Biosafety Course | [Issuer] |
+| Basic Life Support | [Issuer] |
+
+**Languages:** Portuguese (native) · English ([level])
+
+---
+
+## GitHub
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DevLuanderE&show_icons=true&theme=github_dark&hide_border=true">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true">
 </p>
